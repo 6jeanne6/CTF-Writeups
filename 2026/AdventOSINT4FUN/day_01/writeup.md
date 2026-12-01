@@ -16,6 +16,7 @@ Easy
 The blog post gives us:
 - a date and hour: `7 novembre 2026, 6h45`
 - a photo
+
 It asks for the number of the flight the person will take.
 
 <p align="center">
@@ -28,6 +29,6 @@ You can use tools such as [Flightera](https://www.flightera.net/en/search) to tr
 
 Thus, I search for `Nantes Atlantique (NTE)` as departure place the 7th of November 2026 after 7AM.
 
-Amont the flights displayed, there is one flight which goes to Senegal, a country which uses CFA Franc currency.
+Amont the flights displayed, there is one flight which goes to Senegal, a country that uses CFA Franc currency.
 
 The flag is: `TO8020`
